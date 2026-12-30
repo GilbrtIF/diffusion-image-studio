@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+Secrets/
+secrets/
+outputs/
+hf-cache/
+*.safetensors
+*.ckpt
+*.ipynb
+*.mp4
+*.zip
+.ipynb_checkpoints/
